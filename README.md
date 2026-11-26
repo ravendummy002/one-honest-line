@@ -12,7 +12,7 @@ One line of complete honesty: honestly? I am not a morning person, a people pers
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (136 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (132 characters, one line, deterministic).
 
 ---
 
